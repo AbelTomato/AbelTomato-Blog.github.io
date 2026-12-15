@@ -1,35 +1,30 @@
 {
-  "lastUpdate": "2026-12-14T03:18:26.922Z",
-  "total": "138 hrs 17 mins",
-  "daily_average": "3 hrs 14 mins",
+  "lastUpdate": "2026-12-15T00:36:44.616Z",
+  "total": "137 hrs 20 mins",
+  "daily_average": "3 hrs 12 mins",
   "stats": {
     "last_7_days": {
-      "total_seconds": 59395.78,
-      "total_text": "16h 29m",
+      "total_seconds": 39871.396,
+      "total_text": "11h 4m",
       "days_active": 4
     },
     "last_30_days": {
-      "total_seconds": 386884.198,
-      "total_text": "107h 28m",
+      "total_seconds": 375507.591,
+      "total_text": "104h 18m",
       "days_active": 23
     },
     "last_365_days": {
-      "total_seconds": 4843534.265,
-      "total_text": "1345h 25m",
-      "days_active": 272
+      "total_seconds": 4843566.414,
+      "total_text": "1345h 26m",
+      "days_active": 273
     },
     "all_time": {
-      "total_seconds": 4843534.265,
-      "total_text": "1345h 25m",
-      "days_active": 272
+      "total_seconds": 4843566.414,
+      "total_text": "1345h 26m",
+      "days_active": 273
     }
   },
   "weekly": [
-    {
-      "date": "2026-12-08",
-      "seconds": 19556.533,
-      "text": "5 hrs 25 mins"
-    },
     {
       "date": "2026-12-09",
       "seconds": 19328.324,
@@ -57,6 +52,11 @@
     },
     {
       "date": "2026-12-14",
+      "seconds": 32.149,
+      "text": "0 secs"
+    },
+    {
+      "date": "2026-12-15",
       "seconds": 0,
       "text": "0 secs"
     }
@@ -1220,13 +1220,17 @@
     },
     {
       "date": "2026-12-14",
+      "seconds": 32.149
+    },
+    {
+      "date": "2026-12-15",
       "seconds": 0
     }
   ],
   "languages": [
     {
       "name": "Markdown",
-      "total_seconds": 1664354.1014890007
+      "total_seconds": 1664386.2504890007
     },
     {
       "name": "Python",
@@ -3812,6 +3816,9 @@
     },
     "2026-12-12": {},
     "2026-12-13": {},
-    "2026-12-14": {}
+    "2026-12-14": {
+      "Markdown": 32.149
+    },
+    "2026-12-15": {}
   }
 }
