@@ -1,26 +1,26 @@
 {
-  "lastUpdate": "2026-12-17T04:44:07.496Z",
-  "total": "149 hrs 5 mins",
-  "daily_average": "3 hrs 16 mins",
+  "lastUpdate": "2026-12-17T12:24:48.836Z",
+  "total": "152 hrs 28 mins",
+  "daily_average": "3 hrs 21 mins",
   "stats": {
     "last_7_days": {
-      "total_seconds": 52165.663,
-      "total_text": "14h 29m",
+      "total_seconds": 64336.327000000005,
+      "total_text": "17h 52m",
       "days_active": 5
     },
     "last_30_days": {
-      "total_seconds": 365493.41800000006,
-      "total_text": "101h 31m",
+      "total_seconds": 377664.08200000005,
+      "total_text": "104h 54m",
       "days_active": 24
     },
     "last_365_days": {
-      "total_seconds": 4893088.883,
-      "total_text": "1359h 11m",
+      "total_seconds": 4905259.547,
+      "total_text": "1362h 34m",
       "days_active": 276
     },
     "all_time": {
-      "total_seconds": 4893088.883,
-      "total_text": "1359h 11m",
+      "total_seconds": 4905259.547,
+      "total_text": "1362h 34m",
       "days_active": 276
     }
   },
@@ -57,8 +57,8 @@
     },
     {
       "date": "2026-12-17",
-      "seconds": 5628.394,
-      "text": "1 hr 33 mins"
+      "seconds": 17799.058,
+      "text": "4 hrs 56 mins"
     }
   ],
   "heatmap": [
@@ -1232,13 +1232,13 @@
     },
     {
       "date": "2026-12-17",
-      "seconds": 5628.394
+      "seconds": 17799.058
     }
   ],
   "languages": [
     {
       "name": "Markdown",
-      "total_seconds": 1688625.3214890007
+      "total_seconds": 1693525.7194890007
     },
     {
       "name": "Python",
@@ -1250,7 +1250,7 @@
     },
     {
       "name": "TypeScript",
-      "total_seconds": 344657.27200000023
+      "total_seconds": 345218.1160000002
     },
     {
       "name": "JavaScript",
@@ -1258,7 +1258,7 @@
     },
     {
       "name": "Java",
-      "total_seconds": 131222.75899999996
+      "total_seconds": 134393.61399999997
     },
     {
       "name": "Astro",
@@ -1266,11 +1266,11 @@
     },
     {
       "name": "JSON",
-      "total_seconds": 109162.29506799999
+      "total_seconds": 109746.095068
     },
     {
       "name": "SQL",
-      "total_seconds": 42029.668999999994
+      "total_seconds": 42053.899999999994
     },
     {
       "name": "Bash",
@@ -1294,7 +1294,7 @@
     },
     {
       "name": "Rust",
-      "total_seconds": 22831.751000000004
+      "total_seconds": 22839.015000000003
     },
     {
       "name": "YAML",
@@ -1419,6 +1419,10 @@
     {
       "name": "Objective-C",
       "total_seconds": 52.455999999999996
+    },
+    {
+      "name": "Less",
+      "total_seconds": 25.472
     },
     {
       "name": "C#",
@@ -3844,10 +3848,14 @@
       "Java Properties": 0.725
     },
     "2026-12-17": {
-      "Markdown": 2335.898,
-      "JSON": 1339.129,
-      "Other": 996.263,
-      "Java": 957.104
+      "Markdown": 7236.296,
+      "Java": 4127.959,
+      "Other": 3894.063,
+      "JSON": 1922.929,
+      "TypeScript": 560.844,
+      "Less": 25.472,
+      "SQL": 24.231,
+      "Rust": 7.264
     }
   }
 }
