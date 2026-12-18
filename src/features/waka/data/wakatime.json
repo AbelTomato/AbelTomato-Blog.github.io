@@ -1,35 +1,30 @@
 {
-  "lastUpdate": "2026-12-17T21:48:07.433Z",
-  "total": "152 hrs 28 mins",
+  "lastUpdate": "2026-12-18T04:00:18.595Z",
+  "total": "152 hrs 35 mins",
   "daily_average": "3 hrs 21 mins",
   "stats": {
     "last_7_days": {
-      "total_seconds": 64336.327000000005,
-      "total_text": "17h 52m",
+      "total_seconds": 63287.98700000001,
+      "total_text": "17h 34m",
       "days_active": 5
     },
     "last_30_days": {
-      "total_seconds": 377664.08200000005,
-      "total_text": "104h 54m",
+      "total_seconds": 367363.2860000001,
+      "total_text": "102h 2m",
       "days_active": 24
     },
     "last_365_days": {
-      "total_seconds": 4905259.547,
-      "total_text": "1362h 34m",
-      "days_active": 276
+      "total_seconds": 4906822.252,
+      "total_text": "1363h 0m",
+      "days_active": 277
     },
     "all_time": {
-      "total_seconds": 4905259.547,
-      "total_text": "1362h 34m",
-      "days_active": 276
+      "total_seconds": 4906822.252,
+      "total_text": "1363h 0m",
+      "days_active": 277
     }
   },
   "weekly": [
-    {
-      "date": "2026-12-11",
-      "seconds": 2611.045,
-      "text": "43 mins"
-    },
     {
       "date": "2026-12-12",
       "seconds": 0,
@@ -59,6 +54,11 @@
       "date": "2026-12-17",
       "seconds": 17799.058,
       "text": "4 hrs 56 mins"
+    },
+    {
+      "date": "2026-12-18",
+      "seconds": 1562.705,
+      "text": "26 mins"
     }
   ],
   "heatmap": [
@@ -1233,12 +1233,16 @@
     {
       "date": "2026-12-17",
       "seconds": 17799.058
+    },
+    {
+      "date": "2026-12-18",
+      "seconds": 1562.705
     }
   ],
   "languages": [
     {
       "name": "Markdown",
-      "total_seconds": 1693525.7194890007
+      "total_seconds": 1694729.8174890007
     },
     {
       "name": "Python",
@@ -1250,7 +1254,7 @@
     },
     {
       "name": "TypeScript",
-      "total_seconds": 345218.1160000002
+      "total_seconds": 345576.72300000023
     },
     {
       "name": "JavaScript",
@@ -3856,6 +3860,10 @@
       "Less": 25.472,
       "SQL": 24.231,
       "Rust": 7.264
+    },
+    "2026-12-18": {
+      "Markdown": 1204.098,
+      "TypeScript": 358.607
     }
   }
 }
