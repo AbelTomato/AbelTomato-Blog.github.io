@@ -1,26 +1,26 @@
 {
-  "lastUpdate": "2026-12-18T04:00:18.595Z",
-  "total": "152 hrs 35 mins",
-  "daily_average": "3 hrs 21 mins",
+  "lastUpdate": "2026-12-18T12:00:34.017Z",
+  "total": "153 hrs 18 mins",
+  "daily_average": "3 hrs 22 mins",
   "stats": {
     "last_7_days": {
-      "total_seconds": 63287.98700000001,
-      "total_text": "17h 34m",
+      "total_seconds": 65867.52,
+      "total_text": "18h 17m",
       "days_active": 5
     },
     "last_30_days": {
-      "total_seconds": 367363.2860000001,
-      "total_text": "102h 2m",
+      "total_seconds": 369942.8190000001,
+      "total_text": "102h 45m",
       "days_active": 24
     },
     "last_365_days": {
-      "total_seconds": 4906822.252,
-      "total_text": "1363h 0m",
+      "total_seconds": 4909401.785,
+      "total_text": "1363h 43m",
       "days_active": 277
     },
     "all_time": {
-      "total_seconds": 4906822.252,
-      "total_text": "1363h 0m",
+      "total_seconds": 4909401.785,
+      "total_text": "1363h 43m",
       "days_active": 277
     }
   },
@@ -57,8 +57,8 @@
     },
     {
       "date": "2026-12-18",
-      "seconds": 1562.705,
-      "text": "26 mins"
+      "seconds": 4142.238,
+      "text": "1 hr 9 mins"
     }
   ],
   "heatmap": [
@@ -1236,13 +1236,13 @@
     },
     {
       "date": "2026-12-18",
-      "seconds": 1562.705
+      "seconds": 4142.238
     }
   ],
   "languages": [
     {
       "name": "Markdown",
-      "total_seconds": 1694729.8174890007
+      "total_seconds": 1695345.4594890007
     },
     {
       "name": "Python",
@@ -1254,7 +1254,7 @@
     },
     {
       "name": "TypeScript",
-      "total_seconds": 345576.72300000023
+      "total_seconds": 345736.2270000002
     },
     {
       "name": "JavaScript",
@@ -1298,7 +1298,7 @@
     },
     {
       "name": "Rust",
-      "total_seconds": 22839.015000000003
+      "total_seconds": 24541.629000000004
     },
     {
       "name": "YAML",
@@ -3862,8 +3862,10 @@
       "Rust": 7.264
     },
     "2026-12-18": {
-      "Markdown": 1204.098,
-      "TypeScript": 358.607
+      "Markdown": 1819.74,
+      "Rust": 1702.614,
+      "TypeScript": 518.111,
+      "Other": 101.773
     }
   }
 }
